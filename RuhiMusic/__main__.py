@@ -26,10 +26,12 @@ from RuhiMusic.misc import sudo
 from RuhiMusic.plugins import ALL_MODULES
 from RuhiMusic.utils.database import get_banned_users, get_gbanned
 from RuhiMusic.plugins.tools.clone import restart_bots
+from RuhiMusic.utils.keepalive import start_keepalive
 from config import BANNED_USERS
 
 
 async def init():
+    await start_keepalive()  # open $PORT first so Render/Koyeb health checks pass
     if (
         not config.STRING1
         and not config.STRING2

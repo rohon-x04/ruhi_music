@@ -85,6 +85,7 @@ docker run --env-file .env ruhi-x-music
 ```
 
 Heroku (`heroku.yml`, `app.json`), Railway (`railway.json`) and Render (`render.yaml`) files are included.
+On hosts that require an open port (Render *Web Service*, Koyeb) the bot automatically serves a small health page on `$PORT`; a Render *Background Worker* needs nothing extra.
 Python **3.11** is recommended (`runtime.txt`).
 
 ---
