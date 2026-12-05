@@ -1,0 +1,79 @@
+{
+  "name": "Ruhi x Music",
+  "description": "Ruhi x Music: a Telegram voice-chat music bot with cloneable bots, autoplay, queue tools and more.",
+  "logo": "https://files.catbox.moe/93ax15.jpg",
+  "keywords": [
+    "python3",
+    "telegram",
+    "bot",
+    "Ruhi",
+    "MusicBot",
+    "telegram-bot",
+    "pyrogram"
+  ],
+  "env": {
+    "API_ID": {
+      "description": "Get this value from https://my.telegram.org",
+      "value": "",
+      "required": true
+    },
+    "API_HASH": {
+      "description": "Get this value from https://my.telegram.org",
+      "value": "",
+      "required": true
+    },
+    "BOT_TOKEN": {
+      "description": "A Bot's token from Botfather",
+      "value": "",
+      "required": true
+    },
+    "MONGO_DB_URI": {
+      "description": "MongoDB url from https://cloud.mongodb.com (leave empty if you use Firebase).",
+      "value": "",
+      "required": false
+    },
+    "FIREBASE_CREDENTIALS": {
+      "description": "Firebase service-account JSON (or base64 of it) to use Firestore instead of MongoDB.",
+      "value": "",
+      "required": false
+    },
+    "OWNER_ID": {
+      "description": "The user id of user whom you would like to add as OWNER.",
+      "value": "",
+      "required": true
+    },
+    "STRING_SESSION": {
+      "description": "A Pyrogram v2 String Session from Replit.",
+      "value": "",
+      "required": true
+    },
+    "HEROKU_API_KEY": {
+      "description": "Your Heroku account's API key",
+      "value": "",
+      "required": false
+    },
+    "HEROKU_APP_NAME": {
+      "description": "Your heroku app name",
+      "value": "",
+      "required": false
+    },
+    "LOG_GROUP_ID": {
+      "description": "Your Log Group ID, add your bot and promote as an admin with full rights!. Do not ever try to put channel ID here.",
+      "value": "",
+      "required": true
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    },
+    {
+      "url": "heroku/nodejs"
+    },
+    {
+      "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest.git"
+    }
+  ],
+  "stack": "container",
+  "repository": "https://github.com/rohon-x04/ruhi_music"
+}

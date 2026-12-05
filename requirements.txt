@@ -1,0 +1,38 @@
+# ── Telegram / voice chat ──
+kurigram
+pytgcrypto
+py-tgcalls==0.9.7          # pinned: the call engine is written for this API
+uvloop; sys_platform != "win32"
+
+# ── Database ──
+motor>=3.3                 # MongoDB (pulls a compatible pymongo)
+dnspython>=2.4             # needed for mongodb+srv:// URIs
+google-cloud-firestore>=2.14   # Firebase / Firestore backend
+
+# ── Networking ──
+aiohttp>=3.9
+aiofiles>=23.2
+requests>=2.31
+httpx[http2]==0.25.2       # pinned: newer httpx breaks youtube-search-python
+beautifulsoup4>=4.12
+
+# ── Media / downloads ──
+yt-dlp>=2025.1.1           # YouTube changes often; keep this current
+py-yt-search
+youtube-search
+youtube-search-python
+spotipy>=2.23
+ffmpeg-python>=0.2
+hachoir>=3.2
+pillow>=10.0,<12
+numpy>=1.26
+opencv-python>=4.8
+unidecode>=1.3
+
+# ── Utilities ──
+python-dotenv>=1.0
+pyyaml>=6.0
+psutil>=5.9
+gitpython>=3.1
+heroku3>=5.2
+speedtest-cli>=2.1

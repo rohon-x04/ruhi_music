@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.session
+*.session-journal
+downloads/
+cache/
+raw_files/
+logs.txt
+log.txt
