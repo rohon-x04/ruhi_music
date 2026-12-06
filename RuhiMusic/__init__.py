@@ -39,3 +39,10 @@ Spotify = SpotifyAPI()
 Resso = RessoAPI()
 Telegram = TeleAPI()
 YouTube = YouTubeAPI()
+
+# a dead picture link must never stop /start, /help, /ping ... from answering
+import config as _config
+from pyrogram import Client as _Client
+from RuhiMusic.utils.safe_media import apply as _patch_safe_media
+
+_patch_safe_media(_Client, _config.BANNER_URL, LOGGER(__name__))

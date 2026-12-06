@@ -110,6 +110,7 @@ confirmer = {}
 # Default pictures (start, ping and Spotify playlist use the repo banner). Each one can be changed with its own env var.
 _RAW = "https://raw.githubusercontent.com/rohon-x04/ruhi_music/main/assets/"
 _BANNER = _RAW + "ruhi-x-music-banner.png"
+BANNER_URL = _BANNER  # used as the fallback when another picture link is dead
 START_IMG_URL = getenv("START_IMG_URL") or _BANNER
 PING_IMG_URL = getenv("PING_IMG_URL") or _RAW + "ping.jpg"
 PLAYLIST_IMG_URL = getenv("PLAYLIST_IMG_URL") or "https://envs.sh/W_z.jpg"
